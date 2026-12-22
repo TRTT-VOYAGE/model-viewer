@@ -1,4 +1,9 @@
 # The `<model-viewer>` project
+🥉 ৩. model-viewer - ⭐ 8.5k stars!
+"Easily display interactive 3D models on the web and in AR!"
+ভাই, মনে আছে GNM? 3D মাথা?
+এই model-viewer দিয়া ঐ 3D মাথাটারে Website-এ দেখাইতে পারবা!
+GNM + model-viewer = TRTT-তে 3D মানুষ!
 
 This is the main GitHub repository for the `<model-viewer>` web component and
 all of its related projects.
